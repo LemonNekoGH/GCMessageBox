@@ -1,4 +1,8 @@
 # GCMessageBox
+
+> [!WARNING]
+> 这个项目从 2026-12-10 开始已归档。试试 GameCreator 插件商城里的 [便捷的简易弹窗](https://www.gamecreator.com.cn/plug/det/1185) 或 [windows弹窗 v1.5](https://www.gamecreator.com.cn/plug/det/1107) 吧！
+
 GC 插件，用于显示对话框界面（这应该是一个完整的引擎自带的 API，但是目前没有就只好做插件了）
 
 ### 使用方法
